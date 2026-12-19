@@ -1,3 +1,17 @@
+.phd-notice {
+  color: #bf5050;
+}
+
+@keyframes phd-blink {
+  50% { color: #e58c8c; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .phd-notice {
+    animation: phd-blink 1.8s ease-in-out infinite;
+  }
+}
+
 /* latin-ext */
 @font-face {
   font-family: 'Lato';
